@@ -1,4 +1,4 @@
-Question NO.1 What is Data?
+Question No.1 What is Data?
 
 Data is a collection of raw facts and figures, such as numbers, words, measurements, observations or even just descriptions of things.
 
@@ -10,7 +10,7 @@ Qualitative data is descriptive information (it describes something)
 Quantitative data, is numerical information (numbers).
 
 
-Question NO.2 what is database?
+Question No.2 what is database?
 
 
 The basic electronic information storage unit
@@ -23,3 +23,9 @@ Examples:
 
 phone book
 address book 
+
+
+
+Question No. 3 What is database management system?
+
+A database management system (DBMS) is system software for creating and managing databases. The DBMS provides users and programmers with a systematic way to create, retrieve, update and manage data.
