@@ -77,3 +77,30 @@ Database systems interface with many different technologies and have a significa
 To maximize the efficiency of the database system, you must keep your system current. Therefore, you must perform frequent updates and apply the latest patches and security measures to all components. Because database technology advances rapidly, personnel training costs tend to be significant. Vendor dependence. Given the heavy investment in technology and personnel training, companies might be reluctant to change database vendors. As a consequence, vendors are less likely to offer pricing point advantages to existing customers, and those customers might be limited in their choice of database system components.
 4. Frequent upgrade/replacement cycles.
 DBMS vendors frequently upgrade their products by adding new functionality. Such new features often come bundled in new upgrade versions of the software. Some of these versions require hardware upgrades. Not only do the upgrades themselves cost money, but it also costs money to train database users and administrators to properly use and manage the new features.
+
+
+Question No.5 Types of DBMS.
+
+DBMS Types
+
+Distributed DBMS
+A Distributed Database Management System is a software system that permits the management of a distributed database and makes the distribution transparent to the users.
+A distributed database is a collection of multiple, logically interrelated databases distributed over a computer network.
+Sometimes "distributed database system" is used to refer jointly to the distributed database and the distributed DBMS.
+
+
+Client server DBMS
+The Client--Server DBMS Model has emerged as the main paradigm in database computing.
+The Enhanced Client--Server architecture takes advantage of all the available client resources including their disk managers.
+However, when updates occur at the server, some of the client data managers may need to not only be notified about them but also obtain portions of the updates as well.
+
+
+ORDBMS
+An object-relational database (ORD) or object-relational database management system (ORDBMS) is a relational database management system that allows developers to integrate the database with their own custom data types and methods.
+The term object-relational database is sometimes used to describe external software products running over traditional DBMSs to provide similar features; these systems are more correctly referred to as object-relational mapping systems.
+
+
+OODBMS
+In an object oriented database, information is represented in the form of objects as used in Object-Oriented Programming. When database capabilities are combined with object programming language capabilities, the result is an object database management system (ODBMS).
+An ODBMS makes database objects appear as programming language objects in one or more object programming languages.
+An ODBMS extends the programming language with transparently persistent data, concurrency control, data recovery, associative queries, and other capabilities.
